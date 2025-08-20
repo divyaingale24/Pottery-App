@@ -1,0 +1,113 @@
+
+/* Container for the product page */
+.product-page {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.9); /* Semi-transparent card */
+  border-radius: 12px;
+  box-shadow: 0px 6px 16px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  transition: transform 0.3s ease;
+  position: relative;
+  z-index: 2;
+}
+
+.product-page:hover {
+  transform: translateY(-4px);
+}
+
+/* Add background to the whole page */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+
+  /* Pottery gradient background */
+  background: linear-gradient(135deg, #f3f1ee 0%, #e0c097 50%, #d6a27a 100%);
+  min-height: 100vh;
+}
+
+/* Product Title */
+.product-page h2 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  color: #1d3557;
+}
+
+/* Product Image */
+.product-image {
+  width: 100%;
+  max-height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Price & Total */
+.product-page p {
+  font-size: 18px;
+  margin: 8px 0;
+  color: #333;
+}
+
+/* Quantity input */
+.product-page label {
+  display: block;
+  margin: 15px 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+}
+
+.product-page input[type="number"] {
+  margin-left: 10px;
+  padding: 6px 8px;
+  width: 70px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  text-align: center;
+  outline: none;
+  transition: border 0.2s;
+}
+
+.product-page input[type="number"]:focus {
+  border-color: #457b9d;
+}
+
+/* Buttons */
+.product-buttons {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.product-buttons button {
+  padding: 10px 20px;
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-buttons button:first-child {
+  background-color: #1d3557;
+  color: #fff;
+}
+
+.product-buttons button:first-child:hover {
+  background-color: #457b9d;
+}
+
+.product-buttons button:last-child {
+  background-color: #e63946;
+  color: #fff;
+}
+
+.product-buttons button:last-child:hover {
+  background-color: #d62828;
+}

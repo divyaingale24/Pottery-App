@@ -1,0 +1,77 @@
+/* Splash.css */
+
+.splash-page {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+
+  /* Background gradient with pottery feel */
+  background: linear-gradient(135deg, #f3f1ee 0%, #e0c097 50%, #d6a27a 100%);
+
+  font-family: 'Poppins', sans-serif;
+}
+
+.splash-logo {
+  width: 160px;
+  margin-bottom: 20px;
+  filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.2));
+}
+
+.splash-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-bottom: 35px;
+  color: #3a2f2f;
+  letter-spacing: 1px;
+}
+
+.splash-buttons {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 20px;
+}
+
+.splash-buttons button {
+  padding: 12px 28px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #5a4e4d, #7b6e6c);
+  color: #fff;
+  font-size: 1.05rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.splash-buttons button:hover {
+  background: linear-gradient(90deg, #7b6e6c, #5a4e4d);
+  transform: translateY(-3px);
+}
+
+.signup-section {
+  margin-top: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.email-input {
+  padding: 10px 14px;
+  border-radius: 25px;
+  border: 1px solid #aaa;
+  width: 240px;
+  margin-bottom: 12px;
+  font-size: 1rem;
+  outline: none;
+  text-align: center;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.email-input:focus {
+  border-color: #7b6e6c;
+}

@@ -1,0 +1,49 @@
+.home-container {
+  text-align: center;
+  padding: 2rem;
+
+  /* 🌿 Pottery Gradient Background */
+  background: linear-gradient(135deg, #f3f1ee 0%, #e0c097 50%, #d6a27a 100%);
+  
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Product List */
+.product-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+  margin-top: 2rem;
+  z-index: 2;
+  position: relative;
+}
+
+/* Product Card */
+.product-card {
+  width: 200px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.95); /* slight transparency */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  padding: 1rem;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  margin-top: 0.8rem;
+  font-size: 1.1rem;
+  color: #333;
+}
