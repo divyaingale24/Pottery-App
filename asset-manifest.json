@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/Pottery-App/static/css/main.f4b9b805.css",
-    "main.js": "/Pottery-App/static/js/main.0ddd0f03.js",
+    "main.js": "/Pottery-App/static/js/main.fed024b1.js",
     "static/media/handmade vese.png": "/Pottery-App/static/media/handmade vese.296ee108837c3e7fcfb9.png",
     "static/media/water-pot.webp": "/Pottery-App/static/media/water-pot.f3f6cb894c7f6559eb6e.webp",
     "static/media/Pottery logo.png": "/Pottery-App/static/media/Pottery logo.cd540963f4df690453b5.png",
@@ -9,10 +9,10 @@
     "static/media/pottery-vase.png": "/Pottery-App/static/media/pottery-vase.7ea1abf043d81220eb76.png",
     "index.html": "/Pottery-App/index.html",
     "main.f4b9b805.css.map": "/Pottery-App/static/css/main.f4b9b805.css.map",
-    "main.0ddd0f03.js.map": "/Pottery-App/static/js/main.0ddd0f03.js.map"
+    "main.fed024b1.js.map": "/Pottery-App/static/js/main.fed024b1.js.map"
   },
   "entrypoints": [
     "static/css/main.f4b9b805.css",
-    "static/js/main.0ddd0f03.js"
+    "static/js/main.fed024b1.js"
   ]
 }
